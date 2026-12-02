@@ -56,7 +56,7 @@ The script sets up data and systems, runs experiments, organizes CSVs, generates
 Note that, for LLM-R2 and LearnedRewrite, by default, `REWRITE_MODE=saved` uses the existing SQL and optimization timings that we obtained with `llm-r2`, and measures execution times anew. To regenerate both rewrites and optimization timings (by actually calling an LLM again), use `REWRITE_MODE=fresh`. Before running, set your OpenAI API key in the same shell.
 
 > [!caution]
-> Note that this makes API calls to ChatGPT and may incur costs. Make sure you have enough quota and are aware of the costs before running the script. Our experience is that one run costs approximately 3 USD.
+> Note that this makes API calls to ChatGPT and may incur costs. Make sure you have enough quota and are aware of the costs before running the script. As a rough estimation, our experience is that one full run of all queries in all benchmarks costs approximately 2 USD.
 
 ```bash
 export OPENAI_API_KEY="your-api-key"
