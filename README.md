@@ -8,7 +8,7 @@ Full technical report available at [technical-report.pdf](technical-report.pdf) 
 
 ## Prerequisites
 
-* Scala 3.3.1 with sbt 1.6.2
+* Scala 3.3.1 with sbt 1.10.2
 * Oracle GraalVM 17.0.12 （the Java Virtual Machine (JVM) used to run the Java/Scala code）
 * For [DPconv](https://github.com/utndatasystems/DPconv/tree/dc56bdc52c452bf86b3ac5c224b0176148c38757), [DuckDB](https://github.com/duckdb/duckdb/tree/7c039464e452ddc3330e2691d3fa6d305521d09b), and [Yannakakis+](https://github.com/ChampionNan/DuckDBYanPlus/tree/38d165ee6dac9db621616121b09bb591fdd67065): CMake 4.0.3, GNU Make 3.81, clang 20.1.3
 * For join tree enumeration with traditional GYO algorithms (implemented by [SparkSQL+](https://github.com/hkustDB/SparkSQLPlus/tree/f22188bba4e971da6defb97c983e06e18e66fd7a)): Maven 3.8.6
@@ -143,7 +143,7 @@ After setting up the datasets, use this script to set up all systems and plottin
 bash src/main/scripts/setup-systems.sh
 ```
 
-This requires Git, wget, unzip, Java 17 (Oracle GraalVM 17.0.12), sbt, Maven, Python 3.12, a C++20 compiler, CMake, and Make. It clones the baseline revisions listed below, builds the required binaries, downloads LLM-R2, installs Python dependencies in `src/main/python/venv`, and stages Scala. Existing checkouts are retained, and build commands run each time so source adjustments are compiled. Set `BUILD_JOBS` (default: 2), `CXX`, or `JVM_MEMORY` (default: `40g`) as needed.
+This requires Git, wget, unzip, Java 17 (Oracle GraalVM 17.0.12), sbt, Maven, Python 3.10.1, a C++20 compiler, CMake, and Make. It clones the baseline revisions listed below, builds the required binaries, downloads LLM-R2, installs Python dependencies in `src/main/python/venv`, and stages Scala. Existing checkouts are retained, and build commands run each time so source adjustments are compiled. Set `BUILD_JOBS` (default: 2), `CXX`, or `JVM_MEMORY` (default: `40g`) as needed.
 
 The following sections describe how to set up each system manually.
 
