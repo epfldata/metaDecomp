@@ -1,7 +1,7 @@
 FROM ubuntu:24.04
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    ca-certificates curl wget git build-essential clang cmake ninja-build \
+    ca-certificates curl wget unzip git build-essential clang cmake ninja-build \
     maven python3 python3-venv jq \
     latexmk texlive-plain-generic texlive-latex-extra texlive-science texlive-publishers texlive-fonts-recommended \
     texlive-fonts-extra fonts-linuxlibertine \
